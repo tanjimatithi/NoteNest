@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteNest - Your Personal Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">NoteNest 📝</h2>
+
+            <nav class="sidebar-menu">
+
+                <a href="#" class="sidebar-item active" data-filter="all">
+                    📝 All Notes
+                </a>
+
+                <a href="#" class="sidebar-item" data-filter="favorites">
+                    ❤️ Favorites
+                </a>
+
+                <a href="#" class="sidebar-item" data-filter="archived">
+                    📥 Archived
+                </a>
+
+                <a href="#" class="sidebar-item" data-filter="trash">
+                    🗑️ Trash
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div>
+                    <h1>My Notes</h1>
+                    <p>Keep your thoughts organized.</p>
+                </div>
+
+                <input
+                    type="text"
+                    placeholder="Search your notes..."
+                    aria-label="Search notes"
+                >
+
+            </header>
+
+
+            <!-- Notes Section -->
+            <section class="notes-section">
+
+                <div class="notes-heading">
+
+                    <h2>Your Notes</h2>
+
+                    <button class="add-btn">
+                        + New Note
+                    </button>
+
+                </div>
+
+
+                <!-- Notes Grid -->
+                <div class="notes-grid">
+
+                    <!-- Starter Note 1 -->
+                    <div class="note-card">
+
+                        <h3>Welcome to NoteNest</h3>
+
+                        <p>
+                            Keep all your important thoughts and ideas
+                            organized in one place.
+                        </p>
+
+                        <small>Today</small>
+
+                    </div>
+
+
+                    <!-- Starter Note 2 -->
+                    <div class="note-card">
+
+                        <h3>My Goals</h3>
+
+                        <p>
+                            Write down your goals and work towards
+                            achieving them every day.
+                        </p>
+
+                        <small>Yesterday</small>
+
+                    </div>
+
+
+                    <!-- Starter Note 3 -->
+                    <div class="note-card">
+
+                        <h3>Daily Reminders</h3>
+
+                        <p>
+                            Remember to complete important tasks
+                            and stay organized.
+                        </p>
+
+                        <small>Today</small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
